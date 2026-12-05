@@ -1,0 +1,16 @@
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\bin\Release\net8.0-windows\modmenu.exe
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\bin\Release\net8.0-windows\modmenu.deps.json
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\bin\Release\net8.0-windows\modmenu.runtimeconfig.json
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\bin\Release\net8.0-windows\modmenu.dll
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\bin\Release\net8.0-windows\modmenu.pdb
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\modmenu.GeneratedMSBuildEditorConfig.editorconfig
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\modmenu.AssemblyInfoInputs.cache
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\modmenu.AssemblyInfo.cs
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\modmenu.csproj.CoreCompileInputs.cache
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\modmenu.sourcelink.json
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\modmenu.dll
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\refint\modmenu.dll
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\modmenu.pdb
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\modmenu.genruntimeconfig.cache
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\ref\modmenu.dll
+D:\GTA VI OPTIMIZASYON\victory-rx580-0.3.2-pascal\rx580\modmenu\obj\Release\net8.0-windows\modmenu.csproj.Up2Date

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "q3Odnjpu4tk=",
+  "success": true,
+  "projectFilePath": "D:\\GTA VI OPTIMIZASYON\\victory-rx580-0.3.2-pascal\\rx580\\modmenu\\modmenu.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\yelme\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\yelme\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\yelme\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\yelme\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.34\\microsoft.netcore.app.host.win-x64.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}

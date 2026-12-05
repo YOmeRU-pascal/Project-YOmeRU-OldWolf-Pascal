@@ -1,0 +1,14 @@
+# rectgs
+# Host refused the rectangle geometry stage for this vertex/pixel pair and the GTX 1080 took the
+# device with it: DXGI_ERROR_DEVICE_REMOVED (0x887A0005), "host pipeline refused with the rectangle
+# geometry stage [vertex 72c739b61097456d, pixel e976a8bdc0d7f6a6]".
+72c739b61097456d
+e976a8bdc0d7f6a6
+# pascal_op5_and_heavy_emu_mesh
+2561af9577c47289
+c06aa62112ffba4c
+0c6c5a3a58e6616b
+4ef35022ff26c5bb
+736b337d48bc0c57
+a26422c01dcf5612
+e135eaf39576263a
